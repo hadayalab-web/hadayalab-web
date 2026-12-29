@@ -47,7 +47,7 @@ Zero-exfiltration in-browser AST inspections (`connect-src 'none'`), non-breakin
 
 ## 🏆 45x Verified Google Cloud & DeepMind Badges
 
-**45 Verified Google Cloud & DeepMind Badges on Google Skills (Diamond League) — 48 Verified Badges / 102 Verified Skills across Google Skills, Credly (31x Verified Skill Badges), and Google Developer Program (`g.dev` 7x NVIDIA GPU / GEAR Pathway Badges)** (31 Credly-Verified Skill Badges + 14 Course Completion Badges on Google Skills; 15 GPU / AlloyDB hands-on labs on g.dev). Publicly verifiable on [**Google Skills (`skills.google`)**](https://www.skills.google/public_profiles/49cdbdb6-20d4-4661-934a-d882c7f5c6cf), [**Credly (`credly.com/users/hadayalab`)**](https://www.credly.com/users/hadayalab), [**Google Developer (`g.dev/hadayalab`)**](https://g.dev/hadayalab), and [**`hadayalab.com/credentials/`**](https://hadayalab.com/credentials/).
+**45 Verified Google Cloud & DeepMind Badges on Google Skills (Diamond League, 9,951 pts; 31 Credly-Verified Skill Badges + 14 Course Completion Badges / 102 Verified Skill Tags) and 19 Badges on Google Developer Program (`g.dev`: 6 NVIDIA GPU & Cloud badges, GEAR Building Production-Ready Agents, and Learning 15 activities)**. Publicly verifiable on [**Google Skills (`skills.google`)**](https://www.skills.google/public_profiles/49cdbdb6-20d4-4661-934a-d882c7f5c6cf), [**Credly (`credly.com/users/hadayalab`)**](https://www.credly.com/users/hadayalab), [**Google Developer (`g.dev/hadayalab`)**](https://g.dev/hadayalab), and [**`hadayalab.com/credentials/`**](https://hadayalab.com/credentials/).
 
 | Engineering Domain | Verified Badges | Representative Credentials |
 | :--- | :---: | :--- |
