@@ -10,8 +10,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fhadayalab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadayalab)
 [![X](https://img.shields.io/badge/X-@hadayalab-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/hadayalab)
 
-**Sovereign AI & Cloud Systems Engineering and Supply-Chain Defense.**  
-Zero-exfiltration in-browser AST inspections (`connect-src 'none'`), non-breaking runtime vaccines, and DSSE Ed25519 signed CycloneDX 1.6 SBOM attestations powered by Cloudflare Edge Workers + D1 + Google Cloud Run & BigQuery.
+**Deterministic AI & Cloud Systems Engineering, Frontier Evaluation & Supply-Chain Defense.**  
+Client-side Ed25519 DSSEv1 CycloneDX 1.6 SBOM attestations (`cra-attest-action`), reproducible runtime & AI-agent supply-chain security advisories, fail-closed evaluation harnesses, and deterministic MCP tooling across Cloudflare Pages and Google Cloud Run / Vertex AI.
 
 ---
 
@@ -19,10 +19,10 @@ Zero-exfiltration in-browser AST inspections (`connect-src 'none'`), non-breakin
 
 | Repository | Stack & Architecture | Live Verification |
 | :--- | :--- | :--- |
-| [**hadayalab-web/apify-mcp-actors**](https://github.com/hadayalab-web/apify-mcp-actors) | **Deterministic Financial XBRL, Perpetual DEX Microstructure & Parimutuel De-Vigging MCP Actors**: US SEC EDGAR 10-K/8-K/Form 4 accounting ratio & filing velocity normalizer, Hyperliquid HIP-3 multi-tier marginTables & L2 depth analyzer, and Shin (1993) / Power Method overround de-vigging engine. | [![CI](https://github.com/hadayalab-web/apify-mcp-actors/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/apify-mcp-actors/actions/workflows/ci.yml)<br>Python 3.11–3.13 · 15 pytest · MIT |
-| [**`hadayalab-web/claude-fts5-runner`**](https://github.com/hadayalab-web/claude-fts5-runner) | **Zero-Dependency SQLite FTS5 BM25 Context Indexer & Dual-Path Runner for Claude Code**: Path A (direct) / Path B (FTS5 BM25 grounded retrieval), incremental SHA-256 Markdown section indexing, query sanitization, and UTF-8 stdin prompt delivery. | [![CI](https://github.com/hadayalab-web/claude-fts5-runner/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/claude-fts5-runner/actions/workflows/ci.yml)<br>`Python 3.10–3.13` · `72 pytest` · `MIT` |
+| [**`hadayalab-web/cra-attest-action`**](https://github.com/hadayalab-web/cra-attest-action) | **Zero-Dependency EU CRA CycloneDX 1.6 SBOM & Ed25519 DSSEv1 GitHub Action**: Client-side CycloneDX 1.6 SBOM generation with PII/credential scrubbing, local Ed25519 DSSEv1 PAE signing/verification, and read-only CISA KEV / OSV.dev triage CLI. | [![CI](https://github.com/hadayalab-web/cra-attest-action/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/cra-attest-action/actions/workflows/ci.yml)<br>`Node.js 20+` · `MIT` |
 | [**`hadayalab-web/pandemic-fortress-advisories`**](https://github.com/hadayalab-web/pandemic-fortress-advisories) | **Signed CycloneDX 1.6 SBOMs, Lockfile Fixtures & Ed25519 DSSE Verifier**: Public advisory mirror (`PAIN-2026-001` – `006`), reproducible `vulnerable.json` / `patched.json` test vectors, and zero-dependency Node.js signature verifier (`verify_sbom.mjs`). | [![SBOM CI](https://github.com/hadayalab-web/pandemic-fortress-advisories/actions/workflows/verify-sbom.yml/badge.svg)](https://github.com/hadayalab-web/pandemic-fortress-advisories/actions/workflows/verify-sbom.yml)<br>`CycloneDX 1.6` · `Ed25519` · `MIT` |
-| [**`hadayalab-web/cra-attest-action`**](https://github.com/hadayalab-web/cra-attest-action) | **Zero-Dependency EU CRA CycloneDX 1.6 SBOM & Ed25519 DSSEv1 GitHub Action**: Client-side CycloneDX 1.6 SBOM generation, Ed25519 DSSEv1 PAE signing/verification, and read-only CISA KEV / OSV.dev triage CLI. | [![CI](https://github.com/hadayalab-web/cra-attest-action/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/cra-attest-action/actions/workflows/ci.yml)<br>`Node.js 20+` · `MIT` |
+| [**`hadayalab-web/apify-mcp-actors`**](https://github.com/hadayalab-web/apify-mcp-actors) | **Deterministic Financial XBRL, Perpetual DEX Microstructure & Parimutuel De-Vigging MCP Actors**: US SEC EDGAR 10-K/8-K/Form 4 accounting ratio & filing velocity normalizer, Hyperliquid HIP-3 multi-tier marginTables & L2 depth analyzer, and Shin (1993) / Power Method overround de-vigging engine. | [![CI](https://github.com/hadayalab-web/apify-mcp-actors/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/apify-mcp-actors/actions/workflows/ci.yml)<br>`Python 3.11–3.13` · `15 pytest` · `MIT` |
+| [**`hadayalab-web/claude-fts5-runner`**](https://github.com/hadayalab-web/claude-fts5-runner) | **Zero-Dependency SQLite FTS5 BM25 Context Indexer & Dual-Path Runner for Claude Code**: Path A (direct) / Path B (FTS5 BM25 grounded retrieval), incremental SHA-256 Markdown section indexing, query sanitization, and UTF-8 stdin prompt delivery. | [![CI](https://github.com/hadayalab-web/claude-fts5-runner/actions/workflows/ci.yml/badge.svg)](https://github.com/hadayalab-web/claude-fts5-runner/actions/workflows/ci.yml)<br>`Python 3.10–3.13` · `72 pytest` · `MIT` |
 
 ---
 
@@ -39,6 +39,7 @@ Zero-exfiltration in-browser AST inspections (`connect-src 'none'`), non-breakin
 
 - **Public Ed25519 Verification Gateway**: [`https://hadayalab.com/verify/`](https://hadayalab.com/verify/)
 - **Public JWK Key Set (`hadayalab-attest-2026-ed25519-k2`)**: [`https://hadayalab.com/.well-known/hadayalab-attestation-keys.json`](https://hadayalab.com/.well-known/hadayalab-attestation-keys.json)
+- **RFC 9116 Security Disclosure (`security.txt`)**: [`https://hadayalab.com/.well-known/security.txt`](https://hadayalab.com/.well-known/security.txt)
 - **MIT Open-Source Repositories Index**: [`https://hadayalab.com/open-source/`](https://hadayalab.com/open-source/)
 - **Evaluation Practice & Confidentiality Boundary**: [`https://hadayalab.com/evaluation/`](https://hadayalab.com/evaluation/)
 - **Machine-Readable Index (`llms.txt`)**: [`https://hadayalab.com/llms.txt`](https://hadayalab.com/llms.txt)
